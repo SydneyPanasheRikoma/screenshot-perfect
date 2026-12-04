@@ -492,7 +492,7 @@ function Index() {
                 className="pl-hero-copy"
                 initial={reducedMotion ? false : { opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={reducedMotion ? undefined : { opacity: 0, y: -8 }}
+                {...(reducedMotion ? {} : { exit: { opacity: 0, y: -8 } })}
                 transition={{ duration: 0.6, ease: "easeOut" }}
               >
                 <p className="pl-eyebrow pl-hero-eyebrow">
@@ -568,7 +568,7 @@ function Index() {
           className="pl-trust-strip"
           aria-label="Store benefits"
           initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+          {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
@@ -586,7 +586,7 @@ function Index() {
           id="featured"
           className="pl-section pl-featured-section"
           initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+          {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
           viewport={{ once: true, amount: 0.08 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
@@ -637,10 +637,10 @@ function Index() {
                       key={product.id}
                       className="pl-product-card"
                       initial={reducedMotion ? false : { opacity: 0, y: 18 }}
-                      whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+                      {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
                       viewport={{ once: true, amount: 0.12 }}
                       transition={{ duration: 0.42, delay: index * 0.06, ease: "easeOut" }}
-                      whileHover={reducedMotion ? undefined : { y: -4 }}
+                      {...(reducedMotion ? {} : { whileHover: { y: -4 } })}
                     >
                       <div className="pl-product-image-wrap">
                         <img
@@ -726,7 +726,7 @@ function Index() {
           id="categories"
           className="pl-section pl-category-section"
           initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+          {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
           viewport={{ once: true, amount: 0.12 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
@@ -761,7 +761,7 @@ function Index() {
           id="brands"
           className="pl-section pl-brands-section"
           initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+          {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
           viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
@@ -796,7 +796,7 @@ function Index() {
           id="offers"
           className="pl-section pl-store-section"
           initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          whileInView={reducedMotion ? undefined : { opacity: 1, y: 0 }}
+          {...(reducedMotion ? {} : { whileInView: { opacity: 1, y: 0 } })}
           viewport={{ once: true, amount: 0.08 }}
           transition={{ duration: 0.5, ease: "easeOut" }}
         >
